@@ -1,4 +1,11 @@
 # Plan  
+
+# Rules  
+- Github flow  
+https://qiita.com/tbpgr/items/4ff76ef35c4ff0ec8314  
+- Coding rules  
+prettierに従う  
+
 # Knowledges  
 ## React Native  
 - MacにReactNativeを導入したときに、つまづいた点　 
