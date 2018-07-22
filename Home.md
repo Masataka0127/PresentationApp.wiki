@@ -4,17 +4,17 @@
 ```
 - src  
 ∟ debug  // for test component 
-∟- components/  // Presentational components
+∟ components/  // Presentational components
   ∟ hoge/
    ∟index.js
    ∟styles.js 
-∟- containers  // Container components  
+∟ containers  // Container components  
   ∟ hoge/
    ∟index.js  // only logic for process props  
-∟- screens  // for react navigators  
+∟ screens  // for react navigators  
   ∟ hoge/
    ∟index.js // only logic for transition screen  
-∟- reducers  // for manage common state  
+∟ reducers  // for manage common state  
   ∟ index.js 
   ∟ actions.js
 ```  
