@@ -1,5 +1,21 @@
 # Plan  
 
+# File structure  
+```
+- src  
+|- debug  // for test component 
+|- components/  // Presentational components
+  ∟ hoge/index.js, styles.js 
+|- containers  // Container components  
+  ∟ hoge/index.js  // only logic for process props  
+|- screens  // for react navigators  
+  ∟ hoge/index.js // only logic for transition screen  
+|- reducers  // for manage common state  
+  ∟ index.js 
+  ∟ actions.js
+```  
+- https://qiita.com/tenta1111/items/7b4d2ea1a4d1d2336032  
+
 # Rules  
 - Github flow  
 https://qiita.com/tbpgr/items/4ff76ef35c4ff0ec8314  
